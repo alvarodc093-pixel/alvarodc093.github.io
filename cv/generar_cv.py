@@ -54,19 +54,19 @@ ES = {
             "App web en producción que estima las reseñas de un juego a 30 días con las de sus primeros 3, 7 o 14 días. 3.019 lanzamientos reales, validado en 604 que el modelo no había visto.",
             "Precisión del 95 % cuando el día 7 avisa de que un lanzamiento va «por debajo». Incluye un asistente RAG (LLM y embeddings) que cita sus fuentes y un dashboard de Power BI.",
         ]),
-        ("Olist: análisis SQL de un e-commerce real", "SQL · DuckDB", f"{GH}/Olist-SQL-Analysis", None, [
+        ("Olist: análisis SQL de un e-commerce real", "SQL · DuckDB", f"{GH}/Olist-SQL-Analysis", "https://alvarodc093-pixel.github.io/Olist-SQL-Analysis/", [
             "11 consultas sobre 97.905 pedidos: cohortes, recompra, Pareto de categorías, logística y vendedores. 13 controles de calidad de datos y 20 tests.",
             "Hallazgos: solo el 3 % de los clientes repite compra y un retraso de más de 7 días baja la valoración media de 4,3 a 1,7.",
         ]),
-        ("Contoso Retail: dashboard de ventas", "Power BI · DAX · Power Query", f"{GH}/Contoso-Retail-PowerBI", None, [
+        ("Contoso Retail: dashboard de ventas", "Power BI · DAX · Power Query", f"{GH}/Contoso-Retail-PowerBI", "https://alvarodc093-pixel.github.io/Contoso-Retail-PowerBI/", [
             "Informe de 5 páginas sobre 224.000 ventas con modelo en estrella y 28 medidas DAX (año anterior, acumulado, objetivo, clientes nuevos).",
             "Medidas DAX validadas contra SQL en 10 años de datos. KPI de 2025: −7,5 % en ventas y 85,7 % del objetivo.",
         ]),
-        ("Segmentación RFM y valor de vida del cliente (CLV)", "Python · Pandas · SciPy", f"{GH}/Customer-Segmentation-RFM", None, [
+        ("Segmentación RFM y valor de vida del cliente (CLV)", "Python · Pandas · SciPy", f"{GH}/Customer-Segmentation-RFM", "https://alvarodc093-pixel.github.io/Customer-Segmentation-RFM/", [
             "10 segmentos con acciones de marketing para 5.852 clientes. Modelos BG/NBD y Gamma-Gamma programados desde cero.",
             "Validado en 6 meses no vistos: 2 % de error en las compras previstas. El 20 % de clientes con más valor previsto concentra el 73 % del gasto real.",
         ]),
-        ("A/B test de una campaña publicitaria", "Python · SciPy · statsmodels", f"{GH}/Marketing-AB-Test", None, [
+        ("A/B test de una campaña publicitaria", "Python · SciPy · statsmodels", f"{GH}/Marketing-AB-Test", "https://alvarodc093-pixel.github.io/Marketing-AB-Test/", [
             "588.101 usuarios: +43 % de conversión (IC 95 %: +30 % a +58 %) con test z, bootstrap y enfoque bayesiano, ajustado con regresión logística.",
             "Solo el 30 % de las compras se debe a los anuncios y el efecto aparece a partir de 25 impresiones. Calculado el CPM máximo rentable.",
         ]),
@@ -128,19 +128,19 @@ EN = {
             "Production web app that predicts a game's 30-day reviews from its first 3, 7 or 14 days. Trained on 3,019 real launches and validated on 604 the model had never seen.",
             "95 % precision when it flags a launch as \"below\" on day 7. Includes a RAG assistant (LLM and embeddings) that cites its sources and a Power BI dashboard.",
         ]),
-        ("Olist: SQL analysis of a real e-commerce business", "SQL · DuckDB", f"{GH}/Olist-SQL-Analysis", None, [
+        ("Olist: SQL analysis of a real e-commerce business", "SQL · DuckDB", f"{GH}/Olist-SQL-Analysis", "https://alvarodc093-pixel.github.io/Olist-SQL-Analysis/", [
             "11 queries on 97,905 orders: cohorts, repeat purchases, category Pareto, logistics and sellers. 13 data quality checks and 20 tests.",
             "Findings: only 3 % of customers buy again, and deliveries over 7 days late drop the average rating from 4.3 to 1.7.",
         ]),
-        ("Contoso Retail: sales dashboard", "Power BI · DAX · Power Query", f"{GH}/Contoso-Retail-PowerBI", None, [
+        ("Contoso Retail: sales dashboard", "Power BI · DAX · Power Query", f"{GH}/Contoso-Retail-PowerBI", "https://alvarodc093-pixel.github.io/Contoso-Retail-PowerBI/", [
             "5-page report on 224,000 sales with a star schema and 28 DAX measures (prior year, YTD, budget, new customers).",
             "DAX measures validated against SQL across 10 years of data. 2025 KPIs: sales −7.5 % and 85.7 % of budget.",
         ]),
-        ("RFM segmentation and customer lifetime value (CLV)", "Python · Pandas · SciPy", f"{GH}/Customer-Segmentation-RFM", None, [
+        ("RFM segmentation and customer lifetime value (CLV)", "Python · Pandas · SciPy", f"{GH}/Customer-Segmentation-RFM", "https://alvarodc093-pixel.github.io/Customer-Segmentation-RFM/", [
             "10 segments with marketing actions for 5,852 customers. BG/NBD and Gamma-Gamma models implemented from scratch.",
             "Validated on 6 unseen months: 2 % error on predicted purchases. The predicted top 20 % of customers captures 73 % of real spend.",
         ]),
-        ("A/B test of an advertising campaign", "Python · SciPy · statsmodels", f"{GH}/Marketing-AB-Test", None, [
+        ("A/B test of an advertising campaign", "Python · SciPy · statsmodels", f"{GH}/Marketing-AB-Test", "https://alvarodc093-pixel.github.io/Marketing-AB-Test/", [
             "588,101 users: +43 % conversion (95 % CI +30 % to +58 %) with z-test, bootstrap and Bayesian analysis, adjusted with logistic regression.",
             "Only 30 % of purchases are driven by the ads and the effect appears from 25 impressions. Break-even CPM calculated.",
         ]),
