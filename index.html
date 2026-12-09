@@ -3,33 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>&Aacute;lvaro Domingo Cord&oacute;n | Data Analyst Junior &amp; BI</title>
-<meta name="description" content="Portafolio de &Aacute;lvaro Domingo Cord&oacute;n, Data Analyst Junior. SQL, Python y Power BI: an&aacute;lisis de e-commerce en SQL, dashboard de ventas con DAX, A/B testing, segmentaci&oacute;n RFM y CLV, y modelos de machine learning con datos reales y demos en vivo.">
+<title>&Aacute;lvaro Domingo Cord&oacute;n | Data Analyst, IA aplicada y BI</title>
+<meta name="description" content="Portafolio de &Aacute;lvaro Domingo Cord&oacute;n, Data Analyst con IA aplicada. SQL, Python y Power BI: an&aacute;lisis de e-commerce en SQL, dashboard de ventas con DAX, A/B testing, segmentaci&oacute;n RFM y CLV, y modelos de machine learning con datos reales y demos en vivo.">
 <meta name="author" content="&Aacute;lvaro Domingo Cord&oacute;n">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1a56db">
 <link rel="canonical" href="https://alvarodc093-pixel.github.io/alvarodc093.github.io/">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="&Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst Junior &amp; BI">
-<meta property="og:description" content="Data Analyst Junior. SQL, Python y Power BI: an&aacute;lisis de e-commerce, dashboards con DAX, A/B testing y segmentaci&oacute;n de clientes con datos reales.">
+<meta property="og:title" content="&Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst, IA aplicada y BI">
+<meta property="og:description" content="Data Analyst con IA aplicada. SQL, Python y Power BI: an&aacute;lisis de e-commerce, dashboards con DAX, A/B testing y segmentaci&oacute;n de clientes con datos reales.">
 <meta property="og:image" content="https://alvarodc093-pixel.github.io/alvarodc093.github.io/profile.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alvarodc093-pixel.github.io/alvarodc093.github.io/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="&Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst Junior &amp; BI">
-<meta name="twitter:description" content="Data Analyst Junior. SQL, Python y Power BI: an&aacute;lisis de e-commerce, dashboards con DAX, A/B testing y segmentaci&oacute;n de clientes con datos reales.">
+<meta name="twitter:title" content="&Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst, IA aplicada y BI">
+<meta name="twitter:description" content="Data Analyst con IA aplicada. SQL, Python y Power BI: an&aacute;lisis de e-commerce, dashboards con DAX, A/B testing y segmentaci&oacute;n de clientes con datos reales.">
 <meta name="twitter:image" content="https://alvarodc093-pixel.github.io/alvarodc093.github.io/profile.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "\u00c1lvaro Domingo Cord\u00f3n",
-  "jobTitle": "Data Analyst Junior",
+  "jobTitle": "Data Analyst",
   "url": "https://alvarodc093-pixel.github.io/alvarodc093.github.io/",
   "image": "https://alvarodc093-pixel.github.io/alvarodc093.github.io/profile.jpg",
   "email": "mailto:alvarodc093@gmail.com",
-  "knowsAbout": ["SQL", "Python", "Power BI", "DAX", "Power Query", "Microsoft Fabric", "Streamlit", "scikit-learn", "An\u00e1lisis de datos"],
+  "knowsAbout": ["SQL", "Python", "Power BI", "DAX", "Power Query", "Microsoft Fabric", "Streamlit", "scikit-learn", "Machine Learning", "IA generativa", "LLM", "RAG", "An\u00e1lisis de datos"],
   "sameAs": [
     "https://github.com/alvarodc093-pixel",
     "https://linkedin.com/in/alvaro-domingo"
@@ -581,6 +581,31 @@ header .contact-icon {
 .contact-box-card.linkedin { background: #0a66c2; color: #fff; }
 .contact-box-card.github { background: #24292e; color: #fff; }
 .contact-box-card.email { background: var(--primary); color: #fff; }
+.contact-box-card.cv { background: #047857; color: #fff; }
+
+/* Descarga del CV, bien visible */
+.cv-cta { margin-top: 22px; }
+.cv-cta-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #fff; color: #1141a0;
+  font-size: 1.05rem; font-weight: 700; letter-spacing: .2px;
+  padding: 13px 28px; border-radius: 999px; text-decoration: none;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.28);
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+.cv-cta-btn svg { width: 20px; height: 20px; }
+.cv-cta-btn:hover { transform: translateY(-2px); background: #e8eefb; box-shadow: 0 10px 28px rgba(0,0,0,0.32); }
+.cv-cta-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.topnav a.nav-cv {
+  margin-left: auto; align-self: center;
+  background: var(--primary); color: #fff;
+  padding: 7px 16px; border-radius: 999px; border-bottom: none;
+}
+.topnav a.nav-cv:hover { background: var(--primary-dark); color: #fff; }
+@media (max-width: 640px) {
+  .cv-cta { display: flex; justify-content: center; }
+  .cv-cta-btn { width: 100%; justify-content: center; }
+}
 .contact-box-icon { font-size: 1.1rem; }
 .contact-box-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.8; }
 .contact-box-value { font-size: 0.82rem; font-weight: 600; word-break: break-all; }
@@ -770,7 +795,7 @@ footer {
     --bg: #ffffff; --surface: #ffffff; --text: #1a1a2e; --text-light: #5a5a7a; --border: #e0e5f0;
   }
   body { background: #fff; color: #000; font-size: 7pt; line-height: 1.25; }
-  .lang-switch, .repo-toggle, .card-actions, .theme-btn, .topnav, .to-top, .skip-link, #moreRepos, .contact-box, .term-trigger, .cv-download-btn { display: none !important; }
+  .lang-switch, .repo-toggle, .card-actions, .theme-btn, .topnav, .to-top, .skip-link, #moreRepos, .contact-box, .term-trigger, .cv-download-btn, .cv-cta { display: none !important; }
   .container { max-width: 100%; padding: 0; }
   section { padding: 3px 0 2px; page-break-inside: avoid; }
   .section-title { font-size: 9pt; margin-bottom: 3px; color: #1a56db !important; }
@@ -841,6 +866,7 @@ footer {
     <a href="#expTitle" data-i18n="navExp">Experiencia</a>
     <a href="#eduTitle" data-i18n="navEdu">Formaci&oacute;n</a>
     <a href="#contacto" data-i18n="navContact">Contacto</a>
+    <a href="CV_Alvaro_Domingo.pdf" download class="nav-cv cv-dl" data-i18n="navCv">Descargar CV</a>
   </div>
 </nav>
 
@@ -849,7 +875,6 @@ footer {
     <button id="themeToggle" onclick="toggleTheme()" title="Modo oscuro" class="theme-btn" aria-label="Activar modo oscuro">&#9790;</button>
     <button id="langEs" class="active" onclick="switchLanguage('es')" title="Espa&ntilde;ol" aria-label="Espa&ntilde;ol"><svg viewBox="0 0 60 40" width="20" height="14" aria-hidden="true"><rect width="60" height="40" fill="#c60b1e"/><rect y="10" width="60" height="20" fill="#ffc400"/></svg></button>
     <button id="langEn" onclick="switchLanguage('en')" title="English" aria-label="English"><svg viewBox="0 0 60 40" width="20" height="14" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><rect x="0" y="16" width="60" height="8" fill="#fff"/><rect x="26" y="0" width="8" height="40" fill="#fff"/><rect x="0" y="18" width="60" height="4" fill="#c8102e"/><rect x="28" y="0" width="4" height="40" fill="#c8102e"/><path d="M0 0 L60 40 M60 0 L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 L60 40 M60 0 L0 40" stroke="#c8102e" stroke-width="4"/></svg></button>
-    <a href="CV_Alvaro_Domingo.pdf" download id="cvLink" class="cv-download-btn" title="Descargar CV" aria-label="Descargar CV">&#128196;</a>
     <button onclick="window.print()" title="Imprimir" class="theme-btn" style="font-size:0.85rem!important" aria-label="Imprimir">&#128424;</button>
   </div>
   <div class="container">
@@ -857,12 +882,15 @@ footer {
       <img src="profile.jpg" alt="&Aacute;lvaro Domingo Cord&oacute;n" class="profile-photo" width="160" height="160" decoding="async">
       <div class="header-info">
         <h1>&Aacute;lvaro Domingo Cord&oacute;n</h1>
-        <p class="title">Data Analyst Junior &middot; Business Intelligence</p>
+        <p class="title">Data Analyst &middot; IA aplicada &middot; Business Intelligence</p>
         <div class="contact-bar">
           <a href="https://github.com/alvarodc093-pixel" target="_blank" rel="noopener me" class="contact-link" aria-label="GitHub (se abre en una nueva pesta&ntilde;a)"><span class="contact-icon" aria-hidden="true">&#9654;</span> github.com/alvarodc093-pixel <span class="contact-ext" aria-hidden="true">&#8599;</span></a>
           <a href="https://linkedin.com/in/alvaro-domingo" target="_blank" rel="noopener me" class="contact-link" aria-label="LinkedIn (se abre en una nueva pesta&ntilde;a)"><span class="contact-icon" aria-hidden="true">&#9654;</span> linkedin.com/in/alvaro-domingo <span class="contact-ext" aria-hidden="true">&#8599;</span></a>
           <a href="mailto:alvarodc093@gmail.com"><span class="contact-icon" aria-hidden="true">&#9993;</span> alvarodc093@gmail.com</a>
-          <span class="contact-phone"><span class="contact-icon" aria-hidden="true">&#9742;</span> 642 783 118</span>
+          <span class="contact-phone"><span class="contact-icon" aria-hidden="true">&#9742;</span> +34 642 783 118</span>
+        </div>
+        <div class="cv-cta">
+          <a href="CV_Alvaro_Domingo.pdf" download class="cv-cta-btn cv-dl"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg><span data-i18n="cvBtn">Descargar CV (PDF)</span></a>
         </div>
       </div>
     </div>
@@ -872,7 +900,7 @@ footer {
 <main class="container" role="main">
 
   <div class="profile-card" id="perfil" aria-label="Perfil profesional">
-    <p data-i18n="profile"><strong>Data Analyst Junior</strong> formado en <strong>Upgrade Hub</strong>. Convierto datos en decisiones de negocio con <strong>SQL, Python y Power BI</strong>: consultas con funciones de ventana, dashboards con DAX, <strong>A/B testing</strong> y <strong>segmentaci&oacute;n de clientes (RFM y CLV)</strong>, siempre con datos reales, tests y resultados reproducibles. Vengo del sector dental, donde trabaj&eacute; con herramientas digitales y flujos de alta precisi&oacute;n: de ah&iacute; aporto atenci&oacute;n al detalle, rigor y orientaci&oacute;n al cliente. Busco mi <strong>primera oportunidad como Data Analyst junior</strong>.</p>
+    <p data-i18n="profile"><strong>Data Analyst</strong> formado en el bootcamp de Data Analyst e IA de <strong>Upgrade Hub</strong>, con pr&aacute;cticas en empresa. Convierto datos en decisiones de negocio con <strong>SQL, Python y Power BI</strong>: consultas con funciones de ventana, dashboards con DAX, <strong>A/B testing</strong>, <strong>segmentaci&oacute;n de clientes (RFM y CLV)</strong> y <strong>machine learning</strong>, siempre con datos reales, tests y resultados reproducibles. Tambi&eacute;n aplico <strong>IA generativa</strong>: asistentes RAG con LLM y embeddings que citan sus fuentes. Vengo del sector dental, donde trabaj&eacute; con herramientas digitales y flujos de alta precisi&oacute;n: de ah&iacute; aporto atenci&oacute;n al detalle, rigor y orientaci&oacute;n al cliente. Busco mi <strong>primera oportunidad como Data Analyst</strong>.</p>
     <div class="profile-meta">
       <span class="meta-chip" data-i18n="metaRole">Primera oportunidad &middot; Junior</span>
       <span class="meta-chip" data-i18n="metaMode">Remoto o h&iacute;brido</span>
@@ -909,6 +937,17 @@ footer {
         </div>
       </div>
       <div class="skill-group">
+        <h3 data-i18n="skillCat6">Machine learning e IA generativa</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">scikit-learn</span>
+          <span class="skill-tag">LLM (Claude, DeepSeek)</span>
+          <span class="skill-tag">RAG</span>
+          <span class="skill-tag">Embeddings (Ollama)</span>
+          <span class="skill-tag">ChromaDB</span>
+          <span class="skill-tag">Prompt engineering</span>
+        </div>
+      </div>
+      <div class="skill-group">
         <h3 data-i18n="skillCat5">Estad&iacute;stica y experimentaci&oacute;n</h3>
         <div class="skills-tags">
           <span class="skill-tag">A/B testing</span>
@@ -926,15 +965,14 @@ footer {
         </div>
       </div>
       <div class="skill-group">
-        <h3 data-i18n="skillCat4">Datos, IA y herramientas</h3>
+        <h3 data-i18n="skillCat4">Datos y herramientas</h3>
         <div class="skills-tags">
           <span class="skill-tag">SQLite</span>
           <span class="skill-tag">dbt</span>
           <span class="skill-tag">APIs REST</span>
           <span class="skill-tag">ETL &amp; Data Cleaning</span>
-          <span class="skill-tag">Machine learning (scikit-learn)</span>
-          <span class="skill-tag">IA aplicada (LLM / RAG)</span>
           <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">GitHub Actions</span>
         </div>
       </div>
     </div>
@@ -1019,11 +1057,18 @@ footer {
     <h2 class="section-title" data-i18n="expTitle" id="expTitle">Experiencia</h2>
     <div class="timeline">
       <div class="timeline-item">
-        <div class="date">2026 &mdash; Actualidad</div>
-        <h3 data-i18n="exp1Title">Proyecto formativo de An&aacute;lisis de Datos</h3>
-        <div class="company" data-i18n="exp1Company">ESTADRIN SEGUR SL &middot; Upgrade Hub &middot; Rota, Andaluc&iacute;a</div>
-        <p data-i18n="exp1Desc">Proyecto de an&aacute;lisis de datos desarrollado durante el bootcamp de Upgrade Hub, aplicando el flujo completo: extracci&oacute;n, limpieza, modelado y visualizaci&oacute;n. <strong>Tareas:</strong> consultas SQL (JOINs, GROUP BY, subconsultas y agregaciones); dise&ntilde;o de dashboards en Power BI para seguimiento de KPIs; automatizaci&oacute;n de tareas repetitivas con Python; an&aacute;lisis exploratorio (EDA) para detectar tendencias y anomal&iacute;as; elaboraci&oacute;n de informes y visualizaciones para apoyar decisiones. <strong>Resultado:</strong> varios dashboards operativos y un proceso de reporting m&aacute;s r&aacute;pido y fiable.</p>
+        <div class="date">Jun 2026 &mdash; Sep 2026</div>
+        <h3 data-i18n="exp1Title">Data Analyst en pr&aacute;cticas</h3>
+        <div class="company" data-i18n="exp1Company">ESTADRIN SEGUR SL &middot; Rota, Andaluc&iacute;a</div>
+        <p data-i18n="exp1Desc">Pr&aacute;cticas de verano en empresa dentro del bootcamp de Data Analyst e IA de Upgrade Hub, aplicando el flujo completo: extracci&oacute;n, limpieza, modelado y visualizaci&oacute;n. <strong>Tareas:</strong> consultas SQL (JOINs, GROUP BY, subconsultas y agregaciones); dise&ntilde;o de dashboards en Power BI para seguimiento de KPIs; automatizaci&oacute;n de tareas repetitivas con Python; an&aacute;lisis exploratorio (EDA) para detectar tendencias y anomal&iacute;as; elaboraci&oacute;n de informes y visualizaciones para apoyar decisiones. <strong>Resultado:</strong> varios dashboards operativos y un proceso de reporting m&aacute;s r&aacute;pido y fiable.</p>
         <div class="tech-stack"><span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>Pandas</span><span>Git</span><span>GitHub</span><span>Data Cleaning</span><span>Data Visualization</span><span>Data Storytelling</span></div>
+      </div>
+      <div class="timeline-item">
+        <div class="date">2022 &mdash; 2026</div>
+        <h3 data-i18n="exp5Title">Administrador</h3>
+        <div class="company" data-i18n="exp5Company">Negocio propio</div>
+        <p data-i18n="exp5Desc">Gesti&oacute;n del negocio: administraci&oacute;n, control de ingresos y gastos, y relaci&oacute;n con clientes y proveedores. <strong>Competencias:</strong> autonom&iacute;a, organizaci&oacute;n y responsabilidad.</p>
+        <div class="tech-stack"><span>Administraci&oacute;n</span><span>Gesti&oacute;n econ&oacute;mica</span><span>Clientes y proveedores</span></div>
       </div>
       <div class="timeline-item">
         <div class="date">May 2022 &mdash; Nov 2022</div>
@@ -1038,6 +1083,13 @@ footer {
         <div class="company" data-i18n="exp3Company">Digital Dental Box &middot; El Puerto de Santa Mar&iacute;a</div>
         <p data-i18n="exp3Desc">Fabricaci&oacute;n de pr&oacute;tesis dentales en todas sus fases: modelos, cer&aacute;mica, resina y estructuras met&aacute;licas, con control de calidad y cumplimiento de los est&aacute;ndares de precisi&oacute;n y funcionalidad. <strong>Competencias:</strong> aprendizaje continuo, organizaci&oacute;n, trabajo en equipo y atenci&oacute;n al detalle.</p>
         <div class="tech-stack"><span>CAD/CAM Dental</span><span>Impresi&oacute;n 3D</span><span>Cer&aacute;mica Dental</span><span>Resina</span><span>Estructuras Met&aacute;licas</span><span>Control de Calidad</span></div>
+      </div>
+      <div class="timeline-item">
+        <div class="date">2018 &mdash; 2020</div>
+        <h3 data-i18n="exp6Title">Hosteler&iacute;a y mudanzas</h3>
+        <div class="company" data-i18n="exp6Company">Compaginado con la formaci&oacute;n en Pr&oacute;tesis Dentales</div>
+        <p data-i18n="exp6Desc">Trabajos compaginados con los estudios de T&eacute;cnico Superior en Pr&oacute;tesis Dentales. <strong>Competencias:</strong> trabajo en equipo, atenci&oacute;n al cliente y trabajo bajo presi&oacute;n.</p>
+        <div class="tech-stack"><span>Trabajo en equipo</span><span>Atenci&oacute;n al cliente</span></div>
       </div>
       <div class="timeline-item">
         <div class="date">Dic 2014 &mdash; Jul 2015</div>
@@ -1079,7 +1131,7 @@ footer {
       </div>
       <div class="edu-card">
         <h3 data-i18n="lang2Name">Ingl&eacute;s</h3>
-        <p class="institution" data-i18n="lang2Level">Nativo</p>
+        <p class="institution" data-i18n="lang2Level">Biling&uuml;e (nacionalidad estadounidense)</p>
       </div>
     </div>
   </section>
@@ -1091,6 +1143,11 @@ footer {
   <div class="container">
     <h2 class="section-title" data-i18n="contactBottomTitle">Conectemos</h2>
     <div class="contact-box-grid">
+      <a href="CV_Alvaro_Domingo.pdf" download class="contact-box-card cv cv-dl">
+        <span class="contact-box-icon">&#8595;</span>
+        <span class="contact-box-label" data-i18n="contactBottomCv">Curr&iacute;culum</span>
+        <span class="contact-box-value" data-i18n="contactBottomCvValue">Descargar CV en PDF</span>
+      </a>
       <a href="https://github.com/alvarodc093-pixel" target="_blank" rel="noopener" class="contact-box-card github">
         <span class="contact-box-icon">&#9654;</span>
         <span class="contact-box-label" data-i18n="contactBottomGithub">GitHub</span>
@@ -1111,7 +1168,7 @@ footer {
 </section>
 
 <footer role="contentinfo">
-  <div class="container"><span data-i18n="footer">&copy; 2026 &Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst Junior</span> <span class="term-trigger" onclick="openTerminal()" title="Terminal" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openTerminal()" aria-label="Abrir terminal">&gt;_</span></div>
+  <div class="container"><span data-i18n="footer">&copy; 2026 &Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst</span> <span class="term-trigger" onclick="openTerminal()" title="Terminal" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openTerminal()" aria-label="Abrir terminal">&gt;_</span></div>
 </footer>
 
 <button class="to-top" id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba" title="Volver arriba">&#8593;</button>
@@ -1129,7 +1186,7 @@ footer {
 <script>
 var translations = {
   es: {
-    profile: "<strong>Data Analyst Junior</strong> formado en <strong>Upgrade Hub</strong>. Convierto datos en decisiones de negocio con <strong>SQL, Python y Power BI</strong>: consultas con funciones de ventana, dashboards con DAX, <strong>A/B testing</strong> y <strong>segmentaci\u00f3n de clientes (RFM y CLV)</strong>, siempre con datos reales, tests y resultados reproducibles. Vengo del sector dental, donde trabaj\u00e9 con herramientas digitales y flujos de alta precisi\u00f3n: de ah\u00ed aporto atenci\u00f3n al detalle, rigor y orientaci\u00f3n al cliente. Busco mi <strong>primera oportunidad como Data Analyst junior</strong>.",
+    profile: "<strong>Data Analyst</strong> formado en el bootcamp de Data Analyst e IA de <strong>Upgrade Hub</strong>, con pr&aacute;cticas en empresa. Convierto datos en decisiones de negocio con <strong>SQL, Python y Power BI</strong>: consultas con funciones de ventana, dashboards con DAX, <strong>A/B testing</strong>, <strong>segmentaci&oacute;n de clientes (RFM y CLV)</strong> y <strong>machine learning</strong>, siempre con datos reales, tests y resultados reproducibles. Tambi&eacute;n aplico <strong>IA generativa</strong>: asistentes RAG con LLM y embeddings que citan sus fuentes. Vengo del sector dental, donde trabaj&eacute; con herramientas digitales y flujos de alta precisi&oacute;n: de ah&iacute; aporto atenci&oacute;n al detalle, rigor y orientaci&oacute;n al cliente. Busco mi <strong>primera oportunidad como Data Analyst</strong>.",
     metaRole: "Primera oportunidad \u00b7 Junior",
     metaMode: "Remoto o h\u00edbrido",
     metaLoc: "Espa\u00f1a \u00b7 C\u00e1diz y Sevilla",
@@ -1138,9 +1195,15 @@ var translations = {
     stat2: "Registros analizados",
     stat3: "Demos en vivo",
     expTitle: "Experiencia",
-    exp1Title: "Proyecto formativo de An\u00e1lisis de Datos",
-    exp1Company: "ESTADRIN SEGUR SL \u00b7 Upgrade Hub \u00b7 Rota, Andaluc\u00eda",
-    exp1Desc: "Proyecto de an\u00e1lisis de datos desarrollado durante el bootcamp de Upgrade Hub, aplicando el flujo completo: extracci\u00f3n, limpieza, modelado y visualizaci\u00f3n. Tareas: consultas SQL (JOINs, GROUP BY, subconsultas y agregaciones); dise\u00f1o de dashboards en Power BI para seguimiento de KPIs; automatizaci\u00f3n de tareas repetitivas con Python; an\u00e1lisis exploratorio (EDA) para detectar tendencias y anomal\u00edas; elaboraci\u00f3n de informes y visualizaciones para apoyar decisiones. Resultado: varios dashboards operativos y un proceso de reporting m\u00e1s r\u00e1pido y fiable.",
+    exp1Title: "Data Analyst en pr\u00e1cticas",
+    exp1Company: "ESTADRIN SEGUR SL \u00b7 Rota, Andaluc\u00eda",
+    exp1Desc: "Pr\u00e1cticas de verano en empresa dentro del bootcamp de Data Analyst e IA de Upgrade Hub, aplicando el flujo completo: extracci\u00f3n, limpieza, modelado y visualizaci\u00f3n. Tareas: consultas SQL (JOINs, GROUP BY, subconsultas y agregaciones); dise\u00f1o de dashboards en Power BI para seguimiento de KPIs; automatizaci\u00f3n de tareas repetitivas con Python; an\u00e1lisis exploratorio (EDA) para detectar tendencias y anomal\u00edas; elaboraci\u00f3n de informes y visualizaciones para apoyar decisiones. Resultado: varios dashboards operativos y un proceso de reporting m\u00e1s r\u00e1pido y fiable.",
+    exp5Title: "Administrador",
+    exp5Company: "Negocio propio",
+    exp5Desc: "Gesti\u00f3n del negocio: administraci\u00f3n, control de ingresos y gastos, y relaci\u00f3n con clientes y proveedores. <strong>Competencias:</strong> autonom\u00eda, organizaci\u00f3n y responsabilidad.",
+    exp6Title: "Hosteler\u00eda y mudanzas",
+    exp6Company: "Compaginado con la formaci\u00f3n en Pr\u00f3tesis Dentales",
+    exp6Desc: "Trabajos compaginados con los estudios de T\u00e9cnico Superior en Pr\u00f3tesis Dentales. <strong>Competencias:</strong> trabajo en equipo, atenci\u00f3n al cliente y trabajo bajo presi\u00f3n.",
     exp2Title: "Dise\u00f1ador CAD/CAM",
     exp2Company: "Sector Dental \u00b7 Sevilla",
     exp2Desc: "Gesti\u00f3n del flujo digital de trabajos de cl\u00ednicas dentales: dise\u00f1o de coronas, puentes, incrustaciones y pr\u00f3tesis sobre implantes con Exocad, preparaci\u00f3n de archivos para fresado e impresi\u00f3n 3D y control de calidad de los dise\u00f1os. Competencias transferibles: precisi\u00f3n, resoluci\u00f3n de problemas, comunicaci\u00f3n con clientes y gesti\u00f3n de proyectos.",
@@ -1162,13 +1225,14 @@ var translations = {
     skillCat1: "Lenguajes y an\u00e1lisis de datos",
     skillCat2: "Business Intelligence",
     skillCat3: "Visualizaci\u00f3n y aplicaciones",
-    skillCat4: "Datos, IA y herramientas",
+    skillCat4: "Datos y herramientas",
+    skillCat6: "Machine learning e IA generativa",
     skillCat5: "Estad\u00edstica y experimentaci\u00f3n",
     langTitle: "Idiomas",
     lang1Name: "Espa\u00f1ol",
     lang1Level: "Nativo",
     lang2Name: "Ingl\u00e9s",
-    lang2Level: "Nativo",
+    lang2Level: "Biling\u00fce (nacionalidad estadounidense)",
     proj1Tag: "ML \u00b7 Churn",
     proj1Title: "ChurnGuard \u2014 Retenci\u00f3n de jugadores",
     proj1Desc: "\u00bfPor qu\u00e9 se van los jugadores de un juego free-to-play? Analic\u00e9 datos de retenci\u00f3n, segment\u00e9 jugadores por riesgo de abandono y constru\u00ed un modelo de churn con una web interactiva de apoyo a decisiones.",
@@ -1221,7 +1285,7 @@ var translations = {
     proj16Title: "Citi Bike: pipeline de datos con dbt",
     proj16Desc: "\u00bfD\u00f3nde se acumulan las bicis y qu\u00e9 frena la demanda? 14 modelos dbt por capas sobre 972.000 viajes reales y meteorolog\u00eda, con hecho incremental, contrato de datos y 61 tests. 9 estaciones acumulan ~240 bicis cada ma\u00f1ana laborable y la lluvia fuerte resta un 35 % de los viajes.",
     proj15Desc: "\u00bfA qu\u00e9 clientes cuidar, recuperar o dejar? 10 segmentos RFM sobre 5.852 clientes de una tienda online y valor de vida con BG/NBD + Gamma-Gamma programados desde cero. Validado en 6 meses no vistos: acierta las compras con un 2 % de error y su top 20 % concentra el 73 % del gasto real.",
-    footer: "\u00a9 2026 \u00c1lvaro Domingo Cord\u00f3n \u2014 Data Analyst Junior",
+    footer: "\u00a9 2026 \u00c1lvaro Domingo Cord\u00f3n \u2014 Data Analyst",
     projectsTitle: "Proyectos Destacados",
     moreReposTitle: "M\u00e1s Repositorios",
     demoBtn: "Ver demo",
@@ -1237,10 +1301,14 @@ var translations = {
     navExp: "Experiencia",
     navEdu: "Formaci\u00f3n",
     navProjects: "Proyectos",
-    navContact: "Contacto"
+    navContact: "Contacto",
+    navCv: "Descargar CV",
+    cvBtn: "Descargar CV (PDF)",
+    contactBottomCv: "Curr\u00edculum",
+    contactBottomCvValue: "Descargar CV en PDF"
   },
   en: {
-    profile: "<strong>Junior Data Analyst</strong> trained at <strong>Upgrade Hub</strong>. I turn data into business decisions with <strong>SQL, Python and Power BI</strong>: window-function queries, DAX dashboards, <strong>A/B testing</strong> and <strong>customer segmentation (RFM and CLV)</strong>, always with real data, tests and reproducible results. I come from the dental sector, where I worked with digital tools and high-precision workflows, which gives me attention to detail, rigour and a client focus. I am looking for my <strong>first role as a junior Data Analyst</strong>.",
+    profile: "<strong>Data Analyst</strong> trained in the Upgrade Hub Data Analyst &amp; AI bootcamp, with a company internship. I turn data into business decisions with <strong>SQL, Python and Power BI</strong>: window-function queries, DAX dashboards, <strong>A/B testing</strong>, <strong>customer segmentation (RFM and CLV)</strong> and <strong>machine learning</strong>, always with real data, tests and reproducible results. I also apply <strong>generative AI</strong>: RAG assistants with LLMs and embeddings that cite their sources. I come from the dental sector, where I worked with digital tools and high-precision workflows, which gives me attention to detail, rigour and a client focus. I am looking for my <strong>first role as a Data Analyst</strong>.",
     metaRole: "First opportunity \u00b7 Junior",
     metaMode: "Remote or hybrid",
     metaLoc: "Spain \u00b7 C\u00e1diz and Seville",
@@ -1249,9 +1317,15 @@ var translations = {
     stat2: "Records analysed",
     stat3: "Live demos",
     expTitle: "Experience",
-    exp1Title: "Data Analytics training project",
-    exp1Company: "ESTADRIN SEGUR SL \u00b7 Upgrade Hub \u00b7 Rota, Andalusia",
-    exp1Desc: "Data analytics project developed during the Upgrade Hub bootcamp, covering the full workflow: extraction, cleaning, modelling and visualisation. Tasks: SQL queries (JOINs, GROUP BY, subqueries and aggregations); Power BI dashboard design for KPI tracking; automation of repetitive tasks with Python; exploratory data analysis (EDA) to spot trends and anomalies; reports and visualisations to support decisions. Outcome: several operational dashboards and a faster, more reliable reporting process.",
+    exp1Title: "Data Analyst Intern",
+    exp1Company: "ESTADRIN SEGUR SL \u00b7 Rota, Andalusia",
+    exp1Desc: "Summer internship completed as part of the Upgrade Hub Data Analyst &amp; AI bootcamp, covering the full workflow: extraction, cleaning, modelling and visualisation. Tasks: SQL queries (JOINs, GROUP BY, subqueries and aggregations); Power BI dashboard design for KPI tracking; automation of repetitive tasks with Python; exploratory data analysis (EDA) to spot trends and anomalies; reports and visualisations to support decisions. Outcome: several operational dashboards and a faster, more reliable reporting process.",
+    exp5Title: "Owner and Manager",
+    exp5Company: "Own business",
+    exp5Desc: "Ran the business: administration, income and expense control, and client and supplier relations. <strong>Skills:</strong> autonomy, organisation and responsibility.",
+    exp6Title: "Hospitality and removals",
+    exp6Company: "Alongside dental prosthetics studies",
+    exp6Desc: "Jobs held while studying for the Higher Technician diploma in Dental Prosthetics. <strong>Skills:</strong> teamwork, customer service and working under pressure.",
     exp2Title: "CAD/CAM Designer",
     exp2Company: "Dental Sector \u00b7 Seville",
     exp2Desc: "Managed the digital workflow of cases from dental clinics: design of crowns, bridges, inlays and implant-supported prostheses with Exocad, file preparation for milling and 3D printing, and quality control of the designs. Transferable skills: precision, problem-solving, client communication and project management.",
@@ -1273,13 +1347,14 @@ var translations = {
     skillCat1: "Languages and data analysis",
     skillCat2: "Business Intelligence",
     skillCat3: "Visualisation and applications",
-    skillCat4: "Data, AI and tools",
+    skillCat4: "Data and tools",
+    skillCat6: "Machine learning and generative AI",
     skillCat5: "Statistics and experimentation",
     langTitle: "Languages",
     lang1Name: "Spanish",
     lang1Level: "Native",
     lang2Name: "English",
-    lang2Level: "Native",
+    lang2Level: "Bilingual (US citizen)",
     proj1Tag: "ML \u00b7 Churn",
     proj1Title: "ChurnGuard \u2014 Player retention",
     proj1Desc: "Why do players leave a free-to-play game? I analysed retention data, segmented players by churn risk and built a churn model with an interactive decision-support web app.",
@@ -1332,7 +1407,7 @@ var translations = {
     proj16Title: "Citi Bike: a dbt data pipeline",
     proj16Desc: "Where do bikes pile up and what holds demand back? 14 layered dbt models on 972,000 real trips plus weather, with an incremental fact table, a data contract and 61 tests. 9 stations absorb ~240 bikes every weekday morning and heavy rain cuts trips by 35 %.",
     proj15Desc: "Which customers to nurture, win back or let go? 10 RFM segments for 5,852 customers of an online store, plus lifetime value with BG/NBD + Gamma-Gamma built from scratch. Validated on 6 unseen months: purchases predicted within 2 %, and its top 20 % captures 73 % of real spend.",
-    footer: "\u00a9 2026 \u00c1lvaro Domingo Cord\u00f3n \u2014 Junior Data Analyst",
+    footer: "\u00a9 2026 \u00c1lvaro Domingo Cord\u00f3n \u2014 Data Analyst",
     projectsTitle: "Featured Projects",
     moreReposTitle: "More Repositories",
     demoBtn: "View demo",
@@ -1348,7 +1423,11 @@ var translations = {
     navExp: "Experience",
     navEdu: "Education",
     navProjects: "Projects",
-    navContact: "Contact"
+    navContact: "Contact",
+    navCv: "Download CV",
+    cvBtn: "Download CV (PDF)",
+    contactBottomCv: "R\u00e9sum\u00e9",
+    contactBottomCvValue: "Download CV as PDF"
   }
 };
 
@@ -1358,8 +1437,9 @@ function switchLanguage(lang, skipSave) {
   document.documentElement.lang = lang;
   if (!skipSave) { try { localStorage.setItem('lang', lang); } catch (e) {} }
   var t = translations[lang];
-  var cv = document.getElementById('cvLink');
-  if (cv) cv.setAttribute('href', lang === 'en' ? 'CV_Alvaro_Domingo_EN.pdf' : 'CV_Alvaro_Domingo.pdf');
+  document.querySelectorAll('.cv-dl').forEach(function(a) {
+    a.setAttribute('href', lang === 'en' ? 'CV_Alvaro_Domingo_EN.pdf' : 'CV_Alvaro_Domingo.pdf');
+  });
   document.querySelectorAll('[data-i18n]').forEach(function(el) {
     var key = el.getAttribute('data-i18n');
     if (t[key] !== undefined) {
@@ -1477,10 +1557,10 @@ var termHistory = [];
 var termHistIdx = -1;
 var termCmds = {
   help: 'Comandos disponibles:\n  help     &mdash; muestra esta ayuda\n  whoami   &mdash; mi perfil\n  skills   &mdash; habilidades t&eacute;cnicas\n  projects &mdash; proyectos destacados\n  contact  &mdash; informaci&oacute;n de contacto\n  exit     &mdash; cerrar terminal',
-  whoami: '&Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst Junior (BI). SQL, Python, Power BI y Microsoft Fabric. De la precisi&oacute;n dental al an&aacute;lisis de datos.',
-  skills: 'SQL | Python | Pandas | Excel | Power BI | DAX | Power Query | Microsoft Fabric | Streamlit | Plotly | Jupyter | SQLite | APIs REST | ETL | scikit-learn | IA aplicada (LLM/RAG) | Git/GitHub',
+  whoami: '&Aacute;lvaro Domingo Cord&oacute;n &mdash; Data Analyst (BI e IA aplicada). SQL, Python, Power BI, machine learning y RAG. De la precisi&oacute;n dental al an&aacute;lisis de datos.',
+  skills: 'SQL | Python | Pandas | Excel | Power BI | DAX | Power Query | Microsoft Fabric | Streamlit | Plotly | Jupyter | SQLite | APIs REST | ETL | scikit-learn | LLM (Claude, DeepSeek) | RAG | Embeddings (Ollama) | Git/GitHub',
   projects: 'steam-launch-radar &mdash; steam-launch-radar.vercel.app\nolist-sql-analysis &mdash; github.com/alvarodc093-pixel/Olist-SQL-Analysis\ncontoso-retail-powerbi &mdash; github.com/alvarodc093-pixel/Contoso-Retail-PowerBI\ncustomer-segmentation-rfm &mdash; github.com/alvarodc093-pixel/Customer-Segmentation-RFM\nmarketing-ab-test &mdash; github.com/alvarodc093-pixel/Marketing-AB-Test\ncitibike-dbt-analytics &mdash; alvarodc093-pixel.github.io/CitiBike-dbt-Analytics\nenergia-solar &mdash; solar-espana.vercel.app\ngamescope &mdash; gamescope-comparador.vercel.app\norbita &mdash; orbita-espacio.vercel.app\nchurnguard-player-retention &mdash; github.com/alvarodc093-pixel/Churnguard-Player-Retention\ntwitch-audience-analytics &mdash; github.com/alvarodc093-pixel/Twitch-Audience-Analytics\nvideo-game-market-analysis &mdash; github.com/alvarodc093-pixel/Video-Game-Market-Analysis\ndatajob &mdash; github.com/alvarodc093-pixel/Datajob\nvideo-game-rag-assistant &mdash; github.com/alvarodc093-pixel/Video-Game-Rag-Assistant\nguia-pokemon-rojo-fuego-y-verde-hoja &mdash; github.com/alvarodc093-pixel/Guia-Pokemon-rojo-fuego-y-verde-hoja\nclonador-de-voz &mdash; github.com/alvarodc093-pixel/clonador-de-voz',
-  contact: 'Email: alvarodc093@gmail.com\nTel: 642 783 118\nLinkedIn: linkedin.com/in/alvaro-domingo\nGitHub: github.com/alvarodc093-pixel',
+  contact: 'Email: alvarodc093@gmail.com\nTel: +34 642 783 118\nLinkedIn: linkedin.com/in/alvaro-domingo\nGitHub: github.com/alvarodc093-pixel',
   exit: 'Cerrando terminal...'
 };
 
