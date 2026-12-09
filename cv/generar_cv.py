@@ -85,7 +85,7 @@ ES = {
         ("Técnico de laboratorio dental", "Digital Dental Box · El Puerto de Santa María", "sep. 2020 – may. 2022", [
             "Fabricación de prótesis en todas sus fases con estándares estrictos de precisión y control de calidad.",
         ]),
-        ("Hostelería y mudanzas", "Compaginado con los estudios", "2015 – 2020", []),
+        ("Hostelería y mudanzas", "Varios empleadores", "2015 – 2020", []),
         ("Higienista dental", "Clínica Dental Bahía · Cádiz", "dic. 2014 – jul. 2015", []),
     ],
     "formacion": [
@@ -158,7 +158,7 @@ EN = {
         ("Dental Laboratory Technician", "Digital Dental Box · El Puerto de Santa María", "Sep 2020 – May 2022", [
             "Manufactured dental prostheses through every stage to strict precision and quality standards.",
         ]),
-        ("Hospitality and removals", "Alongside studies", "2015 – 2020", []),
+        ("Hospitality and removals", "Various employers", "2015 – 2020", []),
         ("Dental Hygienist", "Clínica Dental Bahía · Cádiz", "Dec 2014 – Jul 2015", []),
     ],
     "formacion": [
