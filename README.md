@@ -1,4 +1,4 @@
-# Álvaro Domingo Cordón — Portafolio
+# Portafolio de Álvaro Domingo Cordón
 
 **CV y portafolio web de Álvaro Domingo Cordón, Data Analyst.**
 
@@ -6,7 +6,7 @@
 
 ![Portada del portafolio](docs/img/portada.png)
 
-## En resumen
+## Resumen
 
 - **Qué es:** una sola página con perfil, experiencia, formación, habilidades y proyectos, cada uno con su demo y su repositorio.
 - **Detalles:** español e inglés, modo oscuro y CV en PDF (español e inglés) generado desde código.
