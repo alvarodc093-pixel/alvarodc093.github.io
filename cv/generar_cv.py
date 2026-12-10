@@ -76,8 +76,7 @@ ES = {
             "Consultas SQL (JOINs, agregaciones y subconsultas) y limpieza de datos con Python (Pandas) para preparar la información de negocio.",
             "Dashboards en Power BI para el seguimiento de KPIs, análisis exploratorio (EDA) e informes para apoyar la toma de decisiones.",
         ]),
-        ("Empleado de supermercado", "Comercio minorista", "2025 – 2026", []),
-        ("Administrador", "Negocio propio", "2022 – 2025", [
+        ("Administrador", "Negocio propio", "2022 – 2026", [
             "Gestión del negocio: administración, control de ingresos y gastos, y relación con clientes y proveedores.",
         ]),
         ("Diseñador CAD/CAM", "Sector dental · Sevilla", "may. 2022 – nov. 2022", [
@@ -150,8 +149,7 @@ EN = {
             "SQL queries (JOINs, aggregations and subqueries) and data cleaning in Python (Pandas) to prepare business data.",
             "Power BI dashboards to track KPIs, exploratory data analysis (EDA) and reports to support decision-making.",
         ]),
-        ("Supermarket Associate", "Retail", "2025 – 2026", []),
-        ("Owner and Manager", "Own business", "2022 – 2025", [
+        ("Owner and Manager", "Own business", "2022 – 2026", [
             "Ran the business: administration, income and expense control, and client and supplier relations.",
         ]),
         ("CAD/CAM Designer", "Dental sector · Seville", "May 2022 – Nov 2022", [
